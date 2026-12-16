@@ -21,7 +21,7 @@ A collection of datasets collected and created from different sources for data a
    - Datasets:
         - [Customer Analytics](dataset/olist_processed_dataset/customer_analytics.csv)
         - [Delivery Analytics](dataset/olist_processed_dataset/delivery_analytics.csv)
-        - [Sales Analytics](dataset/olist_processed_dataset/delivery_analytics.csv)
+        - [Sales Analytics](dataset/olist_processed_dataset/sales_analytics.csv)
         - [Review Analytics](dataset/olist_processed_dataset/review_analytics.csv)
    - Original source: [Olist Brazilian E-Commerce Public Dataset](https://www.kaggle.com/dataset/olistbr/brazilian-ecommerce)
    - **Note**: These datasets have been processed and reorganized for analytical use. Please refer to the original source and its licence terms when using or redistributing the data.
